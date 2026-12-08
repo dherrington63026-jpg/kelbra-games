@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hush Money Motel: a co-op horror motel game</title>
+<meta name="description" content="Run a roadside motel where every guest has a secret, alone or with up to 3 friends. Keep their rules, hide the evidence, pay the loan shark on Sunday. Coming in 2027 to Windows PC.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hush Money Motel: every guest has a secret">
+<meta property="og:description" content="A co-op horror motel game for 1 to 4 players. Coming in 2027 to Windows PC. Get told the day it comes out.">
+<meta property="og:url" content="https://games.kelbrasolutions.net/hush-money-motel/">
+<meta property="og:image" content="https://games.kelbrasolutions.net/hush-money-motel/press/images/motel_cover_1200x630_link-preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{--bg:#f1ecec;--ink:#231a1a;--soft:#6e5c5c;--card:#fbf7f7;--acc:#8e1f1f;--acc-ink:#fff;--line:#e0d3d3;--shade:#e8dcdc}
+@media (prefers-color-scheme:dark){:root{--bg:#120d0d;--ink:#eee3e3;--soft:#b3a0a0;--card:#1c1414;--acc:#e05555;--acc-ink:#1a0c0c;--line:#352525;--shade:#231818}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--acc)}
+img{display:block;max-width:100%;height:auto}
+.wrap{max-width:1000px;margin:0 auto;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px))}
+.hero{padding-block:22px 6px}
+.hero img{border-radius:12px;width:100%;max-width:920px;margin:0 auto;box-shadow:0 10px 30px rgba(0,0,0,.28)}
+h1,h2{font-family:Georgia,"Times New Roman",serif;line-height:1.15;text-wrap:balance}
+h1{font-size:clamp(30px,6vw,46px);margin:26px 0 8px;text-align:center}
+.lead{max-width:44em;margin:0 auto 18px;text-align:center;font-size:19px}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:0 0 26px;padding:0;list-style:none}
+.chips li{margin:0;padding:6px 12px;border:1px solid var(--line);background:var(--card);border-radius:999px;font-size:15px;color:var(--soft)}
+.chips b{color:var(--ink);font-weight:700}
+h2{font-size:clamp(23px,4vw,30px);margin:0 0 10px}
+section{padding-block:30px;border-top:1px solid var(--line)}
+.signup{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 20px;max-width:640px;margin:0 auto;border-top:1px solid var(--line)}
+.signup h2{margin-bottom:6px}
+.signup p{margin:0 0 14px;color:var(--soft)}
+.row{display:flex;flex-wrap:wrap;gap:10px}
+.row input[type=email]{flex:1 1 240px;min-width:0;font:inherit;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.row button{font:inherit;font-weight:700;padding:12px 20px;border:0;border-radius:10px;background:var(--acc);color:var(--acc-ink);cursor:pointer}
+.row button:hover{filter:brightness(1.08)}
+input:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.chat{max-width:640px;margin:16px auto 0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px}
+.chat p{margin:0;flex:1 1 260px;color:var(--soft)}
+.chat p b{color:var(--ink)}
+.chat a.btn{display:inline-block;font-weight:700;text-decoration:none;padding:12px 20px;border-radius:10px;background:var(--acc);color:var(--acc-ink)}
+.chat a.btn:hover{filter:brightness(1.08)}
+.tiny{font-size:14px;color:var(--soft);margin:12px 0 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+@media(max-width:600px){.grid{grid-template-columns:1fr 1fr;gap:8px}}
+.grid a{display:block;border-radius:10px;overflow:hidden;background:var(--shade)}
+.grid img{width:100%}
+.cols{display:grid;grid-template-columns:1fr;gap:22px}
+@media(min-width:760px){.cols{grid-template-columns:1fr 1fr}}
+.cols>div{min-width:0}
+.cols h3{font-family:Georgia,"Times New Roman",serif;font-size:19px;margin:0 0 6px}
+ul{padding-left:20px;margin:0}
+li{margin:0 0 9px}
+.note{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.note p{margin:0 0 10px}.note p:last-child{margin:0}
+footer{color:var(--soft);font-size:15px}
+footer .in{padding-block:26px 50px;border-top:1px solid var(--line)}
+footer p{margin:0 0 8px}
+</style></head><body>
+
+<header class="wrap hero">
+<img src="press/images/header.jpg" width="920" height="430" alt="Hush Money Motel: the neon logo over the two-storey motel at night, a pickup and a muscle car in the lot">
+<h1>Every guest has a secret. Keep it.</h1>
+<p class="lead">Run a roadside motel on Highway 54, alone or with up to 3 friends. Check guests in, clean up after them, keep their rules and their secrets, and pay the loan shark every Sunday.</p>
+<ul class="chips">
+<li><b>1 to 4</b> players, online co-op or solo</li>
+<li><b>Windows PC</b></li>
+<li>Coming in <b>2027</b></li>
+<li>Free demo coming soon</li>
+</ul>
+</header>
+
+<main class="wrap">
+
+<section id="tell-me" style="border-top:0;padding-top:6px">
+<form class="signup" method="post" action="https://app.kit.com/forms/10303563/subscriptions">
+<h2>Tell me the day it comes out</h2>
+<p>Leave your email and we'll write when the free demo opens and on launch day, and only for big news in between.</p>
+<div class="row">
+<input type="email" name="email_address" required autocomplete="email" placeholder="you@example.com" aria-label="Your email address">
+<button type="submit">Tell me</button>
+</div>
+<p class="tiny">We don't share or sell your address, and every email has an unsubscribe link. <a href="privacy.html">Privacy policy</a></p>
+</form>
+<div class="chat">
+<p><b>Want to talk about it?</b> Join the Kelbra Games Discord for Hush Money Motel news, pictures, co-op partners and a place to tell us what you think.</p>
+<a class="btn" href="https://discord.gg/wwbz8SbRuD" rel="noopener">Join the Discord</a>
+</div>
+</section>
+
+<section id="pictures">
+<h2>Real pictures from the game</h2>
+<div class="grid">
+<a href="press/images/01_neon_sign.jpg"><img src="press/images/01_neon_sign_small.jpg" width="640" height="360" alt="The Hush Money Motel neon sign glowing under the Milky Way"></a>
+<a href="press/images/02_figure_in_the_lot.jpg"><img src="press/images/02_figure_in_the_lot_small.jpg" width="640" height="360" alt="A pale figure standing alone in the motel parking lot at night"></a>
+<a href="press/images/05_guest_trunk.jpg"><img src="press/images/05_guest_trunk_small.jpg" width="640" height="360" alt="A night guest at the open trunk of his car outside the rooms"></a>
+<a href="press/images/12_bayou_creature.jpg"><img src="press/images/12_bayou_creature_small.jpg" width="640" height="360" alt="Something from the swamp walking down the walkway in the rain"></a>
+<a href="press/images/13_pine_hollow_blizzard.jpg"><img src="press/images/13_pine_hollow_blizzard_small.jpg" width="640" height="360" alt="The motel sign in a mountain blizzard"></a>
+<a href="press/images/15_coop_power_out.jpg"><img src="press/images/15_coop_power_out_small.jpg" width="640" height="360" alt="A player with a flashlight on the dark walkway when the power is out"></a>
+<a href="press/images/17_morning_newspaper.jpg"><img src="press/images/17_morning_newspaper_small.jpg" width="640" height="360" alt="The morning paper: Two shots fired at motel, guest checks out early"></a>
+<a href="press/images/20_lantern_desk.jpg"><img src="press/images/20_lantern_desk_small.jpg" width="640" height="360" alt="The front desk: Ring for service"></a>
+</div>
+<p class="tiny">Every picture is a real in-game capture. Click one for the full size.</p>
+</section>
+
+<section id="game">
+<h2>The game</h2>
+<p>You and up to three friends just bought the Hush Money Motel on Highway 54, a long way from anywhere, with a loan from Mr. Varga. He owns car washes in three towns, and none of them wash cars. Every Sunday evening his long black car pulls in for the week's payment. Come up short at midnight and the motel is his.</p>
+<p>By day it's a job: check travelers in at the front desk, make beds, scrub stains, plunge toilets, unjam the ice machine and flip the breakers when the power trips. By night the real guests arrive, and each one has a rule.</p>
+<div class="cols" style="margin-top:22px">
+<div>
+<h3>Keep the rules</h3>
+<ul>
+<li>"Don't look in the trunk." "Knock exactly three times." "She must never see her reflection."</li>
+<li>More than 20 night guests, each with a rule and a story. Every night's line-up is different.</li>
+<li>Break a rule and something comes looking for you: hide under a bed, in the closet or behind the shower curtain, and hold your breath.</li>
+</ul>
+</div>
+<div>
+<h3>Hide the evidence</h3>
+<ul>
+<li>At 7 AM the county inspector walks the property. Every bloodstain or shell casing you missed is a strike.</li>
+<li>Mop the blood, stash the briefcase, throw a tarp over the car.</li>
+<li>Keep a guest's secret for hush money, or sell it, and they may come back for you.</li>
+</ul>
+</div>
+<div>
+<h3>Better with friends</h3>
+<ul>
+<li>Online co-op for 1 to 4, or play solo.</li>
+<li>Walkie-talkie calls from the office camera, and an optional traitor night.</li>
+<li>Candles and an oil lamp when the power goes out.</li>
+</ul>
+</div>
+<div>
+<h3>Three motels, three stories</h3>
+<ul>
+<li>Pay off the motel in four weeks and the map opens: a swamp motor court in Louisiana, then a lodge on a Colorado mountain pass.</li>
+<li>Nine story endings. Upgrade the motel into a hideout: a safe, a camera, a freezer, a second floor.</li>
+<li>Easy, Normal and Hard, plus an endless mode.</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="content">
+<h2>What's in it</h2>
+<div class="note">
+<p>Horror and dark crime themes: murder, kidnapping and drug dealing in the story, blood to clean up (there is a Less blood setting), frightening supernatural characters and jump scares. Violence mostly happens off screen.</p>
+<p>There are no purchases with real money inside the game. If something breaks, press Esc and choose Report a Bug.</p>
+</div>
+</section>
+
+<section id="press">
+<h2>Streamers and press</h2>
+<p>You may stream this game and make money from videos of it. Pictures, the logo and the facts are on the <a href="press/">press kit page</a>. Questions: <a href="mailto:support@kelbrasolutions.net">support@kelbrasolutions.net</a></p>
+</section>
+
+<section id="ai">
+<h2>About AI use</h2>
+<p>Some content was made with AI tools during development and then reviewed and edited: some textures and pictures, some 3D props, the spoken voices (open-source text-to-speech with made-up voices; no real person's voice is copied) and the radio songs. Nothing is generated while you play. Every picture on this page is a real in-game capture.</p>
+</section>
+
+</main>
+
+<footer class="wrap"><div class="in">
+<p><a href="press/">Press kit</a> &middot; <a href="support.html">Help and support</a> &middot; <a href="privacy.html">Privacy policy</a> &middot; <a href="https://discord.gg/wwbz8SbRuD" rel="noopener">Discord</a></p>
+<p>Hush Money Motel&trade; &copy; 2026 Kelbra Business Solutions LLC, Missouri, USA. All rights reserved.</p>
+</div></footer>
+</body></html>
